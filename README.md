@@ -38,7 +38,7 @@
 | 04 | 夜间花园 | 仓鼠、书、长颈鹿、钢琴——四样和代码无关的私物 | [打开](https://freedom-fz.github.io/maize-rabbit-blog/#garden) |
 | 05 | 碎碎念 | 三张手写便签 | [打开](https://freedom-fz.github.io/maize-rabbit-blog/#notes) |
 
-> **文章正文不在这里。** 首页那四张卡片目前是占位链接，真实正文是隔壁 [personal-blog/Article](https://github.com/FreeDom-Fz/personal-blog/tree/main/Article) 里的 Markdown，由另一套带索引生成脚本的站点渲染。
+> **文章正文还没落地。** 首页那四张卡片目前是 `#` 占位，点了不跳转。配套的 [Cat_Fox_junjun 个人博客](https://github.com/FreeDom-Fz/personal-blog) 已经准备好了 `Article/` 目录和一键生成索引的脚本，正文写完丢进去就能出页面——那个目录现在还是空的。
 
 ## 为什么只用一个 HTML 文件
 
@@ -124,7 +124,7 @@ python -m http.server 8000
 
 ## 说明与边界
 
-- 首页四张文章卡片链接是 `#` 占位，只做展示，点了不会跳转——正文在 [personal-blog/Article](https://github.com/FreeDom-Fz/personal-blog/tree/main/Article)。
+- 首页四张文章卡片链接是 `#` 占位，只做展示，点了不会跳转；正文尚未上传，计划放进 [personal-blog 的 `Article/`](https://github.com/FreeDom-Fz/personal-blog/tree/main/Article)。
 - 没有评论、没有搜索、没有 RSS、没有分页。单文件换来的清爽，就是这些功能得自己加。
 - 唯一的外链是字体 CSS。GitHub Pages 在国内访问时字体可能加载慢，但页面本身不受影响。
 
