@@ -64,7 +64,7 @@
 
 **还做过的东西**
 
-[Cat_Fox_junjun 个人博客](https://github.com/FreeDom-Fz/personal-blog) · [寻烬工具箱](https://github.com/FreeDom-Fz/xunji-toolbox-flutter) · [校园吸烟 AI 识别](https://github.com/FreeDom-Fz/Campus-Smoking-AI-Recognition-System) · [购件助手](https://github.com/FreeDom-Fz/goujian-assistant) · [树莓派农业监测](https://github.com/FreeDom-Fz/Raspberry-dome) · [全部仓库](https://github.com/FreeDom-Fz?tab=repositories)
+[寻烬工具箱](https://github.com/FreeDom-Fz/xunji-toolbox-flutter) · [校园吸烟 AI 识别](https://github.com/FreeDom-Fz/Campus-Smoking-AI-Recognition-System) · [购件助手](https://github.com/FreeDom-Fz/goujian-assistant) · [树莓派农业监测](https://github.com/FreeDom-Fz/Raspberry-dome) · [全部仓库](https://github.com/FreeDom-Fz?tab=repositories)
 
 <sub>周玄 · 寻烬工作室 ｜ 玉米兔仓库 Maize Rabbit Depot ｜ since 2026</sub>
 
